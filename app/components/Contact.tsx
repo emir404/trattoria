@@ -1,71 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef } from "react";
 import {
   motion,
   useScroll,
   useTransform,
   useReducedMotion,
 } from "motion/react";
+import Link from "next/link";
 import { Reveal, Stagger, StaggerItem, TextLineReveal, EASE } from "./Reveal";
+import { HOURS, DISPLAY_ORDER, useOpenState } from "../data/openingHours";
 
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Trattoria+Lara+Falkenstra%C3%9Fe+16+23564+L%C3%BCbeck";
-
-// index 0 = Sonntag (matches Date.getDay())
-const HOURS: Array<{ day: string; time: string; open: [number, number] | null }> = [
-  { day: "Sonntag", time: "12:00 – 22:00", open: [12 * 60, 22 * 60] },
-  { day: "Montag", time: "Ruhetag", open: null },
-  { day: "Dienstag", time: "17:00 – 22:00", open: [17 * 60, 22 * 60] },
-  { day: "Mittwoch", time: "17:00 – 22:00", open: [17 * 60, 22 * 60] },
-  { day: "Donnerstag", time: "17:00 – 22:00", open: [17 * 60, 22 * 60] },
-  { day: "Freitag", time: "17:00 – 22:00", open: [17 * 60, 22 * 60] },
-  { day: "Samstag", time: "12:00 – 22:00", open: [12 * 60, 22 * 60] },
-];
-
-const DISPLAY_ORDER = [1, 2, 3, 4, 5, 6, 0];
-
-/** Current weekday + minutes in the restaurant's timezone (Europe/Berlin). */
-function berlinNow(): { day: number; minutes: number } {
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "Europe/Berlin",
-    weekday: "short",
-    hour: "numeric",
-    minute: "numeric",
-    hourCycle: "h23",
-  }).formatToParts(new Date());
-  const get = (type: string) =>
-    parts.find((p) => p.type === type)?.value ?? "";
-  const dayIndex = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(
-    get("weekday"),
-  );
-  return {
-    day: dayIndex,
-    minutes: parseInt(get("hour"), 10) * 60 + parseInt(get("minute"), 10),
-  };
-}
-
-function useOpenState() {
-  const [state, setState] = useState<{ day: number; isOpen: boolean } | null>(
-    null,
-  );
-
-  useEffect(() => {
-    const update = () => {
-      const { day, minutes } = berlinNow();
-      const range = HOURS[day].open;
-      setState({
-        day,
-        isOpen: range !== null && minutes >= range[0] && minutes < range[1],
-      });
-    };
-    update();
-    const interval = setInterval(update, 60_000);
-    return () => clearInterval(interval);
-  }, []);
-
-  return state;
-}
 
 export function Contact() {
   const ref = useRef<HTMLElement>(null);
@@ -140,6 +87,21 @@ export function Contact() {
               />
             </motion.a>
           </motion.span>
+
+          <Reveal delay={0.1} className="mt-6">
+            <Link
+              href="/reservierung"
+              className="group inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold uppercase tracking-[0.1em] text-accent sm:min-h-0"
+            >
+              Zur Reservierungsseite
+              <span
+                aria-hidden
+                className="inline-block transition-transform duration-300 group-hover:translate-x-1.5"
+              >
+                →
+              </span>
+            </Link>
+          </Reveal>
 
           <Stagger
             className="mt-8 flex flex-col gap-x-10 gap-y-3 text-[15px] font-medium text-foreground/70 sm:flex-row sm:items-center sm:text-[16px]"

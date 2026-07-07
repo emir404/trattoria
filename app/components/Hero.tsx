@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   motion,
   useScroll,
@@ -12,10 +13,13 @@ import {
 import { Wordmark } from "./Wordmark";
 import { EASE } from "./Reveal";
 
+const MotionLink = motion.create(Link);
+
 const NAV_LINKS = [
   { label: "SPEISEKARTE", href: "#speisekarte" },
   { label: "ÜBER UNS", href: "#ueber-uns" },
   { label: "ÖFFNUNGSZEITEN", href: "#oeffnungszeiten" },
+  { label: "RESERVIEREN", href: "/reservierung" },
   { label: "KONTAKT", href: "#kontakt" },
 ];
 
@@ -74,26 +78,36 @@ export function Hero() {
         </a>
 
         <nav className="hidden items-center gap-6 lg:flex">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              className="py-2 font-semibold text-[16px] tracking-[-0.16px] leading-[1.3] text-foreground transition-opacity hover:opacity-70"
-            >
-              {link.label}
-            </a>
-          ))}
+          {NAV_LINKS.map((link) =>
+            link.href.startsWith("/") ? (
+              <Link
+                key={link.label}
+                href={link.href}
+                className="py-2 font-semibold text-[16px] tracking-[-0.16px] leading-[1.3] text-foreground transition-opacity hover:opacity-70"
+              >
+                {link.label}
+              </Link>
+            ) : (
+              <a
+                key={link.label}
+                href={link.href}
+                className="py-2 font-semibold text-[16px] tracking-[-0.16px] leading-[1.3] text-foreground transition-opacity hover:opacity-70"
+              >
+                {link.label}
+              </a>
+            ),
+          )}
         </nav>
 
-        <motion.a
-          href="tel:+4945139689244"
+        <MotionLink
+          href="/reservierung"
           className="hidden h-[42px] items-center justify-center bg-accent px-6 font-semibold text-[16px] uppercase tracking-[-0.16px] text-background lg:flex"
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.97 }}
           transition={{ type: "spring", stiffness: 400, damping: 20 }}
         >
           Tisch reservieren
-        </motion.a>
+        </MotionLink>
 
         {/* Mobile hamburger */}
         <button
@@ -124,21 +138,31 @@ export function Hero() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35, ease: EASE }}
           >
-            {NAV_LINKS.map((link, i) => (
-              <motion.a
-                key={link.label}
-                href={link.href}
-                onClick={() => setMenuOpen(false)}
-                className="py-2 font-semibold text-[20px] tracking-[-0.2px] text-foreground"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.1 + i * 0.06, ease: EASE }}
-              >
-                {link.label}
-              </motion.a>
-            ))}
-            <motion.a
-              href="tel:+4945139689244"
+            {NAV_LINKS.map((link, i) => {
+              const variantProps = {
+                onClick: () => setMenuOpen(false),
+                className:
+                  "py-2 font-semibold text-[20px] tracking-[-0.2px] text-foreground",
+                initial: { opacity: 0, y: 16 },
+                animate: { opacity: 1, y: 0 },
+                transition: {
+                  duration: 0.5,
+                  delay: 0.1 + i * 0.06,
+                  ease: EASE,
+                },
+              } as const;
+              return link.href.startsWith("/") ? (
+                <MotionLink key={link.label} href={link.href} {...variantProps}>
+                  {link.label}
+                </MotionLink>
+              ) : (
+                <motion.a key={link.label} href={link.href} {...variantProps}>
+                  {link.label}
+                </motion.a>
+              );
+            })}
+            <MotionLink
+              href="/reservierung"
               onClick={() => setMenuOpen(false)}
               className="mt-4 flex h-12 items-center justify-center bg-accent px-8 font-semibold text-[16px] uppercase tracking-[-0.16px] text-background"
               initial={{ opacity: 0, y: 16 }}
@@ -146,7 +170,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.4, ease: EASE }}
             >
               Tisch reservieren
-            </motion.a>
+            </MotionLink>
           </motion.div>
         )}
       </AnimatePresence>
