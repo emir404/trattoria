@@ -1,0 +1,42 @@
+{
+  "name": "Ristorante-Pizzeria Trattoria Lara",
+  "legal_name": "Ristorante Pizzeria Lara TRATTORIA",
+  "owner": "Komal Habib",
+  "cuisine": "Italienisch / Mediterran",
+  "positioning": "Speiselokal der gehobeneren Gastronomie",
+  "district": "Lübeck St. Jürgen",
+  "address": {
+    "street": "Falkenstraße 16",
+    "postal_code": "23564",
+    "city": "Lübeck",
+    "state": "Schleswig-Holstein",
+    "country": "DE"
+  },
+  "contact": {
+    "phone_restaurant": "+49 451 39689244",
+    "phone_mobile": "+49 176 62724242",
+    "email_impressum": "azaanehsan907@gmail.com",
+    "email_datenschutz": "erol@trattoria-lara.de",
+    "website": "https://trattoria-lara.de",
+    "facebook": "https://www.facebook.com/RestaurantTrattoriaLara",
+    "reservation_url": "https://trattoria-lara.de/reservierungen/"
+  },
+  "ust_id": "DE55ZZZ00000032250",
+  "opening_hours": {
+    "monday": "Ruhetag (geschlossen)",
+    "tuesday": "17:00 - 22:00",
+    "wednesday": "17:00 - 22:00",
+    "thursday": "17:00 - 22:00",
+    "friday": "17:00 - 22:00",
+    "saturday": "12:00 - 22:00",
+    "sunday": "12:00 - 22:00",
+    "holidays": "12:00 - 22:00"
+  },
+  "notes": [
+    "Alle Gerichte werden frisch zubereitet.",
+    "Reservierungen erfolgen telefonisch; Reservierungen für Feste und Feierlichkeiten sind möglich.",
+    "Alle Fisch- und Fleischgerichte werden mit Salat und Tagesbeilagen serviert."
+  ],
+  "source": "https://trattoria-lara.de/ (WordPress REST API)",
+  "captured_at": "2026-07-07"
+}

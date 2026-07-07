@@ -1,0 +1,185 @@
+{
+  "currency": "EUR",
+  "source": "https://trattoria-lara.de/speisekarte/",
+  "captured_at": "2026-07-07",
+  "note": "Prices transcribed verbatim from the website. All fish and meat dishes are served with salad and side dishes of the day.",
+  "categories": [
+    {
+      "name": "Antipasti – Vorspeisen",
+      "items": [
+        { "name": "Bruscetta", "price": 5.50, "description": "Aromatische Tomaten, Zwiebeln, Knoblauch, Olivenöl" },
+        { "name": "Mozzarella Caprese", "price": 9.50, "description": "Frische Tomaten, Mozzarella, Basilikum, Olivenöl" },
+        { "name": "Melone Prosciutto di Parma", "price": 9.90, "description": "Parmaschinken mit Honigmelone" },
+        { "name": "Carpaccio di Salmone", "price": 11.50, "description": "Lachs mit Zitronen, Olivenöl und Rucola" },
+        { "name": "Carpaccio", "price": 13.50, "description": "Hauchdünn geschnittenes rohes Rinderfilet, Rucola, Parmesan, Zitronenöl" },
+        { "name": "Vitello Tonato", "price": 13.50, "description": "Kalbfleisch mit Thunfischsauce" },
+        { "name": "Antipasto Misto", "price": 12.90, "description": "Gemischte italienische Vorspeisen (auch vegetarisch)" },
+        { "name": "Broccoli al Gorgonzola", "price": 9.90, "description": "Broccoli in Gorgonzola-Sauce, mit Käse überbacken" },
+        { "name": "Champignons al Gorgonzola", "price": 9.90, "description": "Frische Champignons in Gorgonzola-Sauce mit Käse überbacken" }
+      ]
+    },
+    {
+      "name": "Zuppe – Suppen",
+      "items": [
+        { "name": "Crema di Pomodoro", "price": 5.90, "description": "Tomaten Cremesuppe", "source_spelling": "Website writes it as \"Cremadi Pomodoro\" (missing space)" },
+        { "name": "Minestrone", "price": 6.50, "description": "Italienische Gemüsesuppe" },
+        { "name": "Zuppe di Pesce", "price": 9.50, "description": "Fischsuppe" }
+      ]
+    },
+    {
+      "name": "Insalata – Salate",
+      "items": [
+        { "name": "Insalata Mista", "price": 8.50, "description": "Eisbergsalat, Zwiebeln, Karotten, Mais, Tomaten" },
+        { "name": "Insalata di Pomodori", "price": 8.50, "description": "Rucola, Tomaten, Zwiebeln" },
+        { "name": "Insalata Efos", "price": 11.50, "description": "Gemischter Salat mit Schafskäse, milden Peperoni, Oliven" },
+        { "name": "Insalata Italia", "price": 11.50, "description": "Gemischter Salat mit Schinken und Käse" },
+        { "name": "Insalata Siciliana", "price": 11.90, "description": "Gemischter Salat mit Thunfisch, Oliven und Eiern" },
+        { "name": "Insalata Parma", "price": 13.50, "description": "Gemischter Salat mit gegrilltem Gemüse, Parmaschinken und geraspelten Parmesan" },
+        { "name": "Insalata ala Trattoria", "price": 13.50, "description": "Rucola mit Entenbrust, Cherrytomaten und Parmesan" },
+        { "name": "Insalata ala Sorentina", "price": 15.50, "description": "Rucola mit Scampi, Cherrytomaten, gerösteten Pinienkernen, Parmesansplittern" },
+        { "name": "Insalata ala Lili", "price": 13.50, "description": "Gemischter Salat mit Putenbruststreifen, Schafskäse und Pinienkerne" }
+      ]
+    },
+    {
+      "name": "Bambini – Kinderteller",
+      "items": [
+        { "name": "Kleine Pizza Margherita", "price": 5.50, "description": "Tomatensauce und Käse" },
+        { "name": "Kleine Pizza Salami", "price": 6.00, "description": "Tomatensauce, Käse und Salami" },
+        { "name": "Kleine Pizza Schinken", "price": 6.00, "description": "Tomatensauce, Käse und Schinken" },
+        { "name": "Spaghetti Bolognese", "price": 6.00, "description": "Nudeln in Hackfleischsauce" },
+        { "name": "Spaghetti Napoli", "price": 5.50, "description": "Nudeln mit aromatischer Tomatensauce" },
+        { "name": "Tortellini ala Panna", "price": 6.50, "description": "Gefüllte Nudeln mit Schinken in Sahnesauce" },
+        { "name": "Schnitzel", "price": 9.00, "description": "(natur) gebraten mit Pommes frites" }
+      ]
+    },
+    {
+      "name": "Pizza – Pizzen",
+      "items": [
+        { "name": "Pizza Margherita", "price": 9.00, "description": "Tomatensauce und Käse" },
+        { "name": "Pizza Salami", "price": 10.00, "description": "Tomatensauce, Käse und Salami" },
+        { "name": "Pizza Prosciutto", "price": 10.00, "description": "Tomatensauce, Käse und Schinken" },
+        { "name": "Pizza Funghi", "price": 10.00, "description": "Tomatensauce, Käse, frische Champignons" },
+        { "name": "Pizza Hawai", "price": 11.00, "description": "Tomatensauce, Käse, Ananas und Schinken" },
+        { "name": "Pizza Mozzarella", "price": 11.00, "description": "Tomatensauce, Mozzarella Käse, frische Tomaten, Basilikum" },
+        { "name": "Pizza Tonno", "price": 12.00, "description": "Tomatensauce, Käse, Thunfisch und Zwiebeln" },
+        { "name": "Pizza Diavolo", "price": 12.50, "description": "Tomatensauce, Käse, milde Peperoni, Artischocken, scharfe Salami" },
+        { "name": "Pizza Frutti di Mare", "price": 12.50, "description": "Tomatensauce, Käse, Meeresfrüchte mit Knoblauch" },
+        { "name": "Pizza Vegetariana", "price": 11.50, "description": "Tomatensauce, Käse und frisches Gemüse" },
+        { "name": "Pizza dello Chef", "price": 12.50, "description": "Tomatensauce, Schafskäse, Spinat und Rühreier" },
+        { "name": "Pizza Trattoria", "price": 13.50, "description": "Tomatensauce, Mozzarella-Käse, Parmaschinken, Rucola, Parmesanraspel" },
+        { "name": "Pizza Lara", "price": 14.50, "description": "Tomatensauce, Käse, Riesengarnelen, Krabben, frische Champignons, Muscheln und Knoblauch" },
+        { "name": "Pizza Scampi", "price": 15.00, "description": "Tomatensauce, Käse, Riesengarnelen, Rucola mit Knoblauch" },
+        { "name": "Pizza Italia", "price": 11.50, "description": "Tomatensauce, Käse, frische Champignons, Salami und Schinken" },
+        { "name": "Pizza Speciale", "price": 14.50, "description": "Tomatensauce, Gorgonzola, Parmesan Käse und Parma Schinken" },
+        { "name": "Pizza Napoli", "price": 11.50, "description": "Tomatensauce, Käse, Sardellen, Oliven und Kapern" },
+        { "name": "Pizza Calzone", "price": 12.50, "description": "Gefüllte Pizza mit Tomatensauce, Käse, Salami, Schinken und Champignons" },
+        { "name": "Pizza Quattro Formagio", "price": 12.00, "description": "Tomatensauce mit 4 verschiedenen Käse Sorten", "price_note": "Website lists two prices for this item: 12,00 € and 12,50 €" },
+        { "name": "Pizza Pollo", "price": 12.50, "description": "Tomatensauce, Käse, Putenfleisch, Mais, Zwiebeln und Paprika" }
+      ]
+    },
+    {
+      "name": "Pasta – Nudelgerichte",
+      "items": [
+        { "name": "Spaghetti Napoli", "price": 10.00, "description": "Nudeln mit aromatischer Tomatensauce" },
+        { "name": "Spaghetti aglio e olio", "price": 10.00, "description": "Nudeln mit extra scharfer Peperoncini, Knoblauch und Cherrytomaten" },
+        { "name": "Spaghetti Bolognese", "price": 10.50, "description": "Nudeln in Hackfleischsauce" },
+        { "name": "Spaghetti Carbonara", "price": 11.00, "description": "Nudeln mit Speck, Eiern und Parmesankäse in einer Sahnesauce" },
+        { "name": "Spaghetti Frutti di Mare", "price": 14.00, "description": "Nudeln mit Meeresfrüchten, Tomatensauce und Knoblauch" },
+        { "name": "Spaghetti Scampi", "price": 15.50, "description": "Nudeln mit Riesengarnelen in Cherrytomaten-Sauce mit Knoblauch" },
+        { "name": "Tagliatelle Pesto", "price": 10.50, "description": "Bandnudeln mit Pesto und Sahnesauce" },
+        { "name": "Tagliatelle Alfredo", "price": 12.00, "description": "Bandnudeln mit Schinken, Champignons und Erbsen in einer Tomatensahnesauce mit Parmesansplittern" },
+        { "name": "Tagliatelle Salmone", "price": 14.00, "description": "Bandnudeln mit Lachs und Knoblauch in Tomaten-Sahne-Sauce" },
+        { "name": "Tagliatelle Porcini", "price": 14.00, "description": "Bandnudeln mit Schweinefilet Streifen, Steinpilzen, Parmesan und Rucola in einer braunen Sahnesauce" },
+        { "name": "Tagliatelle don Peppone", "price": 14.00, "description": "Bandnudeln mit Lachs, Zucchini, Pinienkernen und Cherrytomaten in Weißweinsauce" },
+        { "name": "Tagliatelle Mari e Monti", "price": 14.00, "description": "Bandnudeln mit verschiedenen Fischsorten und Gemüse in einer leichten Tomatensauce" },
+        { "name": "Tagliatelle ala Luca", "price": 14.50, "description": "Bandnudeln mit Rindfleisch, frischen Champignons, Zwiebeln und Knoblauch in Tomaten-Sahne-Sauce" },
+        { "name": "Penne all Arrabbiata", "price": 10.50, "description": "Nudeln mit Tomatensoße, scharfen Peperoncini und Knoblauch" },
+        { "name": "Penne all Gorgonzola", "price": 11.50, "description": "Nudeln in Gorgonzolasauce" },
+        { "name": "Penne alla Rucola", "price": 14.00, "description": "Nudeln mit Krabben, Cherrytomaten, Knoblauch, Olivenöl, Rucola und Parmesansplittern in einer leichten Tomatensauce" }
+      ]
+    },
+    {
+      "name": "Gefüllte Pasta – Nudelgerichte",
+      "items": [
+        { "name": "Tortellini alla Panna", "price": 11.00, "description": "Gefüllte Nudeln mit Schinken in Sahnesauce" },
+        { "name": "Tortellini Gorgonzola", "price": 12.00, "description": "Gefüllte Nudel in Gorgonzola-Sahne-Sauce" },
+        { "name": "Tortellini della Casa", "price": 12.00, "description": "Gefüllte Nudeln mit Schinken, Champignons, Zwiebeln und Erbsen in Tomaten-Sahne-Sauce" }
+      ]
+    },
+    {
+      "name": "Pasta al Forno",
+      "items": [
+        { "name": "Macaroni al Forno", "price": 12.50, "description": "Penne mit Hackfleisch und Champignons mit Käse überbacken" },
+        { "name": "Macaroni Trattoria Lara", "price": 13.00, "description": "Penne mit Zucchini, Auberginen, Champignons, Paprika, Zwiebel und Knoblauch in Tomaten-Sahne-Sauce mit Käse überbacken" },
+        { "name": "Lasagne", "price": 12.50, "description": "Nudelauflauf mit Bechamelsauce mit Käse überbacken" },
+        { "name": "Tortellini al Forno", "price": 12.50, "description": "Gefüllte Nudeln in Bolognese Sahne-Sauce mit Käse überbacken" },
+        { "name": "Macaroni Broccoli", "price": 12.50, "description": "Penne mit Broccoli in einer Gorgonzolasauce mit Käse überbacken" }
+      ]
+    },
+    {
+      "name": "Fleischgerichte vom Schwein",
+      "items": [
+        { "name": "Scaloppine al Vino Bianco", "price": 19.00, "description": "Schweinefilet in Weißweinsahnesauce" },
+        { "name": "Scaloppine Valdostana", "price": 19.90, "description": "Schweinefilet mit Schinken in Tomatensahnesauce mit Käse überbacken" },
+        { "name": "Porco alla Griglia", "price": 19.50, "description": "Schweinefilet vom Grill" },
+        { "name": "Scaloppine al Limone", "price": 19.50, "description": "Schweinefilet in Zitronensauce" },
+        { "name": "Scaloppine Gorgonzola", "price": 19.90, "description": "Schweinefilet mit Gorgonzolasauce" },
+        { "name": "Scaloppine bella Donna", "price": 19.90, "description": "Schweinefilet mit gemischten Pilzen und frischen Tomaten in Knoblauchsauce" },
+        { "name": "Saltimbocca alla Romana", "price": 19.90, "description": "Schweinefilet mit Salbei, Parmaschinken, in Weißweinsahnesauce mit Käse überbacken" }
+      ]
+    },
+    {
+      "name": "Fleischgerichte vom Lamm",
+      "items": [
+        { "name": "Filetto d'Angelo alla Griglia", "price": 28.00, "description": "Gegrilltes Lammfilet" },
+        { "name": "Filetto d'Agnello al Gorgonzola", "price": 28.50, "description": "Lammfilet in Gorgonzolasauce" },
+        { "name": "Costolette d'Agnello alla Griglia", "price": 25.50, "description": "Gegrillte Lammkoteletts" }
+      ]
+    },
+    {
+      "name": "Fleischgerichte vom Rind",
+      "items": [
+        { "name": "Bistecca alla Griglia", "price": 26.50, "description": "Rumpsteak vom Grill" },
+        { "name": "Bistecca Funghi e Cipolla", "price": 26.90, "description": "Rumpsteak mit frischen Champignons und Zwiebeln" },
+        { "name": "Bistecca al pepe Verde", "price": 26.90, "description": "Rumpsteak mit grüner Pfeffersauce" },
+        { "name": "Bistecca Gorgonzola", "price": 26.90, "description": "Rumpsteak mit Gorgonzolasauce" }
+      ]
+    },
+    {
+      "name": "Fleischgerichte vom Grill",
+      "items": [
+        { "name": "Grillplatte für eine Person", "price": 24.90, "description": "Verschiedene Fleischsorten vom Grill: Lammkotelette, Putenfleisch, Rumpsteak und Schweinefilet" }
+      ]
+    },
+    {
+      "name": "Le Pesce – Fischgerichte",
+      "items": [
+        { "name": "Calamari alla Griglia", "price": 21.50, "description": "Tintenfisch vom Grill" },
+        { "name": "Calamari alla Genovese", "price": 21.50, "description": "Tintenfisch in scharfer Tomatensauce, Kapern, Oliven, Knoblauch und Spaghetti" },
+        { "name": "Salmone alla Griglia", "price": 22.50, "description": "Lachsfilet vom Grill" },
+        { "name": "Salmone alla Mediterranea", "price": 23.50, "description": "Lachsfilet mit gebratenem Porree, Broccoli, Möhren, Blumenkohl in Weißweinsauce" },
+        { "name": "Salmone al Gorgonzola", "price": 23.50, "description": "Lachsfilet auf einem Spinatbett mit Gorgonzolasauce" },
+        { "name": "Filetto di lucioperca al Forno", "price": 23.50, "description": "Zanderfilet in Gemüse (im Ofen gebacken)" },
+        { "name": "Tonno alla Griglia", "price": 21.50, "description": "Thunfischfilet vom Grill" },
+        { "name": "Tonno alla Genovese", "price": 22.00, "description": "Thunfischfilet mit frischen Tomaten, Kapern, Oliven, Knoblauch in Weißweinsauce" },
+        { "name": "Pesce Spada alla Griglia", "price": 21.50, "description": "Schwertfisch vom Grill" }
+      ]
+    },
+    {
+      "name": "Scampi Gerichte",
+      "items": [
+        { "name": "Scampi alla Griglia", "price": 26.50, "description": "Riesengarnelen vom Grill" },
+        { "name": "Scampi Aglio e olio", "price": 26.50, "description": "Riesengarnelen in Olivenöl, Knoblauch, Weißweinsauce" },
+        { "name": "Scampi Baronessa", "price": 26.50, "description": "Riesengarnelen mit Knoblauch, Cherrytomaten, Weißweinsauce auf einem Bett aus Rucola" },
+        { "name": "Scampi alla Dolce Vita", "price": 26.50, "description": "Riesengarnelen mit Krabben in Kräuterbutter überbacken nach Art des Hauses" },
+        { "name": "Scampi Livornese", "price": 26.50, "description": "Riesengarnelen in scharfer Tomatensauce, Kapern, Oliven und Knoblauch" }
+      ]
+    },
+    {
+      "name": "Fischgerichte vom Grill",
+      "items": [
+        { "name": "Fischplatte für eine Person", "price": 24.90, "description": "Lachsfilet, Garnelen, Thunfisch und Calamari" }
+      ]
+    }
+  ]
+}
